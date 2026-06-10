@@ -12,7 +12,7 @@ import TeamCardFive from "@/components/sections/team/TeamCardFive";
 import FaqBase from "@/components/sections/faq/FaqBase";
 import ContactCTA from "@/components/sections/contact/ContactCTA";
 import FooterBase from "@/components/sections/footer/FooterBase";
-import TestimonialCardFifteen from "@/components/sections/testimonial/TestimonialCardFifteen";
+import TestimonialCardTen from "@/components/sections/testimonial/TestimonialCardTen";
 import { Sparkles, Search, ArrowUpRight, Monitor, Shield, Zap, Puzzle, TrendingUp, Lock, Phone, MessageCircle, BookOpen, Tv, Camera, Music, Settings, Award, Users } from "lucide-react";
 
 export default function WebAgency2Page() {
@@ -33,8 +33,8 @@ export default function WebAgency2Page() {
         <NavbarLayoutFloatingOverlay
           brandName="Grow With Social"
           navItems={[
-            { name: "Práca", id: "work" },
-            { name: "Služby", id: "services" },
+            { name: "Práca", id: "#work" },
+            { name: "Služby", id: "#services" },
             { name: "O nás", id: "/about" },
             { name: "Kontakt", id: "/contact" },
           ]}
@@ -180,16 +180,28 @@ export default function WebAgency2Page() {
               title: "Rastové trendy",              description: "Dátami podložené poznatky na optimalizáciu vašej prítomnosti vo vyhľadávaní a zvýšenie návštevnosti.",              bentoComponent: "line-chart"},
           ]}
         />
-        <TestimonialCardFifteen
-          testimonial="Grow With Social úplne premenil našu online prítomnosť. Tím dodal úchvatnú webovú stránku, ktorá prekonala naše očakávania a zdvojnásobila mieru konverzie."
-          rating={5}
-          author="— Maria Santos, CEO Luxuria Travel"
-          avatars={[
-            { src: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/templates/web-agency-2/team-1.webp", alt: "Client" },
-          ]}
-          ratingAnimation="slide-up"
-          avatarsAnimation="slide-up"
+        <TestimonialCardTen
+          title="Čo hovoria naši klienti"
+          description="Recenzie od našich spokojných klientov po celom svete."
+          textboxLayout="default"
           useInvertedBackground={false}
+          testimonials={[
+            {
+              id: "1",              title: "Transformovali našu online prítomnosť",              quote: "Grow With Social úplne premenil našu online prítomnosť. Tím dodal úchvatnú webovú stránku, ktorá prekonala naše očakávania a zdvojnásobila mieru konverzie.",              name: "Maria Santos",              role: "CEO Luxuria Travel",              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/templates/web-agency-2/team-1.webp"
+            },
+            {
+              id: "2",              title: "Výnimočný dizajn a SEO",              quote: "Ich tím vytvoril moderný dizajn a výrazne zlepšil naše SEO. Vidíme nárast organickej návštevnosti o 40% za tri mesiace. Skutoční profesionáli!",              name: "Ján Novák",              role: "Marketingový riaditeľ, TechSolutions",              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/templates/web-agency-2/team-2.webp"
+            },
+            {
+              id: "3",              title: "Skvelá komunikácia a výsledky",              quote: "Spolupráca s Grow With Social bola bezproblémová. Komunikácia bola vynikajúca a dodaný produkt bol presne to, čo sme potrebovali. Vysoko odporúčame!",              name: "Petra Kováčová",              role: "Zakladateľka, Creative Hub",              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/templates/web-agency-2/team-3.webp"
+            },
+            {
+              id: "4",              title: "Zvýšili naše konverzie",              quote: "Vďaka ich práci sa nám podarilo zvýšiť mieru konverzie o 25%. Sú spoľahliví, efektívni a výsledky hovoria samy za seba.",              name: "Martin Hruška",              role: "E-commerce manažér, Fashionista",              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/templates/web-agency-2/team-4.webp"
+            },
+            {
+              id: "5",              title: "Presvedčivý branding",              quote: "Potrebovali sme osviežiť našu značku a Grow With Social to zvládli s prehľadom. Nové logo a webová identita sú úžasné a naši zákazníci ich milujú.",              name: "Zuzana Fialová",              role: "Majiteľka, Aura Wellness",              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/templates/web-agency-2/team-5.webp"
+            }
+          ]}
         />
         <MetricCardOne
           title="Dôverujú nám lídri v odvetví"

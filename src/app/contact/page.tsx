@@ -24,11 +24,11 @@ export default function ContactPage() {
         <NavbarLayoutFloatingOverlay
           brandName="Grow With Social"
           navItems={[
-            { name: "Home", id: "/" },
-            { name: "Work", id: "/#work" },
-            { name: "Services", id: "/#services" },
-            { name: "About", id: "/about" },
-            { name: "Contact", id: "/contact" }
+            { name: "Domov", id: "/" },
+            { name: "Práca", id: "/#work" },
+            { name: "Služby", id: "/#services" },
+            { name: "O nás", id: "/about" },
+            { name: "Kontakt", id: "/contact" }
           ]}
         />
 
