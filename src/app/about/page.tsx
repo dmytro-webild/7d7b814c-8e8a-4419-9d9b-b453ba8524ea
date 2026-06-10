@@ -9,6 +9,41 @@ import FooterBase from "@/components/sections/footer/FooterBase";
 import { Clock, Sparkles, Star } from "lucide-react";
 
 export default function AboutPage() {
+  const commonNavItems = [
+    { name: "Domov", id: "/" },
+    { name: "Práca", id: "/#work" },
+    { name: "Služby", id: "/services" },
+    { name: "O nás", id: "/about" },
+    { name: "Kontakt", id: "/contact" }
+  ];
+
+  const commonFooterColumnsEnglish = [
+    {
+      title: "Company",      items: [
+        { label: "About", href: "/about" },
+        { label: "Services", href: "/services" },
+        { label: "Work", href: "/#work" },
+        { label: "Contact", href: "/contact" }
+      ]
+    },
+    {
+      title: "Services",      items: [
+        { label: "Web Development", href: "/services" },
+        { label: "SEO", href: "/services" },
+        { label: "Branding", href: "/services" },
+        { label: "UI/UX Design", href: "/services" }
+      ]
+    },
+    {
+      title: "Connect",      items: [
+        { label: "Twitter", href: "/#" },
+        { label: "LinkedIn", href: "/#" },
+        { label: "Instagram", href: "/#" },
+        { label: "Dribbble", href: "/#" }
+      ]
+    }
+  ];
+
   return (
     <ThemeProvider
       defaultButtonVariant="text-stagger"
@@ -25,13 +60,7 @@ export default function AboutPage() {
       <ReactLenis root>
         <NavbarLayoutFloatingOverlay
           brandName="Grow With Social"
-          navItems={[
-            { name: "Domov", id: "/" },
-            { name: "Práca", id: "/#work" },
-            { name: "Služby", id: "/services" },
-            { name: "O nás", id: "/about" },
-            { name: "Kontakt", id: "/contact" }
-          ]}
+          navItems={commonNavItems}
         />
 
         <AboutMetric
@@ -50,32 +79,7 @@ export default function AboutPage() {
         <FooterBase
           logoText="Grow With Social"
           copyrightText="© 2026 | Grow With Social"
-          columns={[
-            {
-              title: "Company",              items: [
-                { label: "About", href: "/about" },
-                { label: "Services", href: "/services" },
-                { label: "Work", href: "/#work" },
-                { label: "Contact", href: "/contact" },
-              ],
-            },
-            {
-              title: "Services",              items: [
-                { label: "Web Development", href: "/services" },
-                { label: "SEO", href: "/services" },
-                { label: "Branding", href: "/services" },
-                { label: "UI/UX Design", href: "/services" },
-              ],
-            },
-            {
-              title: "Connect",              items: [
-                { label: "Twitter", href: "/#" },
-                { label: "LinkedIn", href: "/#" },
-                { label: "Instagram", href: "/#" },
-                { label: "Dribbble", href: "/#" },
-              ],
-            },
-          ]}
+          columns={commonFooterColumnsEnglish}
         />
       </ReactLenis>
     </ThemeProvider>
