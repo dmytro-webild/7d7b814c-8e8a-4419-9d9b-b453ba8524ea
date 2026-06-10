@@ -30,7 +30,6 @@ export default function ContactPage() {
             { name: "About", id: "/about" },
             { name: "Contact", id: "/contact" }
           ]}
-          button={{ text: "Get Started", href: "/contact" }}
         />
 
         <ContactSplit
@@ -39,7 +38,6 @@ export default function ContactPage() {
           description="Tell us about your ideas, and we'll help you bring them to life. Reach out today for a consultation."
           background={{ variant: "rotated-rays-animated" }}
           mediaPosition="right"
-          buttonText="Send Message"
           inputPlaceholder="Your Email Address"
           useInvertedBackground={false}
           onSubmit={(email) => console.log("Contact form submitted with email:", email)}
