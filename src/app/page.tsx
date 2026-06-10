@@ -185,21 +185,22 @@ export default function WebAgency2Page() {
           description="Recenzie od našich spokojných klientov po celom svete."
           textboxLayout="default"
           useInvertedBackground={false}
+          carouselMode="auto"
           testimonials={[
             {
-              id: "1",              title: "Transformovali našu online prítomnosť",              quote: "Grow With Social úplne premenil našu online prítomnosť. Tím dodal úchvatnú webovú stránku, ktorá prekonala naše očakávania a zdvojnásobila mieru konverzie.",              name: "Maria Santos",              role: "CEO Luxuria Travel",              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/templates/web-agency-2/team-1.webp"
+              id: "1",              title: "Transformovali našu online prítomnosť",              quote: "Grow With Social úplne premenil našu online prítomnosť. Tím dodal úchvatnú webovú stránku, ktorá prekonala naše očakávania a zdvojnásobila mieru konverzie.",              name: "Maria S.",              role: "CEO Luxuria Travel",              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/templates/web-agency-2/team-1.webp"
             },
             {
-              id: "2",              title: "Výnimočný dizajn a SEO",              quote: "Ich tím vytvoril moderný dizajn a výrazne zlepšil naše SEO. Vidíme nárast organickej návštevnosti o 40% za tri mesiace. Skutoční profesionáli!",              name: "Ján Novák",              role: "Marketingový riaditeľ, TechSolutions",              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/templates/web-agency-2/team-2.webp"
+              id: "2",              title: "Výnimočný dizajn a SEO",              quote: "Ich tím vytvoril moderný dizajn a výrazne zlepšil naše SEO. Vidíme nárast organickej návštevnosti o 40% za tri mesiace. Skutoční profesionáli!",              name: "Ján N.",              role: "Marketingový riaditeľ, TechSolutions",              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/templates/web-agency-2/team-2.webp"
             },
             {
-              id: "3",              title: "Skvelá komunikácia a výsledky",              quote: "Spolupráca s Grow With Social bola bezproblémová. Komunikácia bola vynikajúca a dodaný produkt bol presne to, čo sme potrebovali. Vysoko odporúčame!",              name: "Petra Kováčová",              role: "Zakladateľka, Creative Hub",              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/templates/web-agency-2/team-3.webp"
+              id: "3",              title: "Skvelá komunikácia a výsledky",              quote: "Spolupráca s Grow With Social bola bezproblémová. Komunikácia bola vynikajúca a dodaný produkt bol presne to, čo sme potrebovali. Vysoko odporúčame!",              name: "Petra K.",              role: "Zakladateľka, Creative Hub",              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/templates/web-agency-2/team-3.webp"
             },
             {
-              id: "4",              title: "Zvýšili naše konverzie",              quote: "Vďaka ich práci sa nám podarilo zvýšiť mieru konverzie o 25%. Sú spoľahliví, efektívni a výsledky hovoria samy za seba.",              name: "Martin Hruška",              role: "E-commerce manažér, Fashionista",              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/templates/web-agency-2/team-4.webp?_wi=2"
+              id: "4",              title: "Zvýšili naše konverzie",              quote: "Vďaka ich práci sa nám podarilo zvýšiť mieru konverzie o 25%. Sú spoľahliví, efektívni a výsledky hovoria samy za seba.",              name: "Martin H.",              role: "E-commerce manažér, Fashionista",              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/templates/web-agency-2/shot-1.webp?_wi=1"
             },
             {
-              id: "5",              title: "Presvedčivý branding",              quote: "Potrebovali sme osviežiť našu značku a Grow With Social to zvládli s prehľadom. Nové logo a webová identita sú úžasné a naši zákazníci ich milujú.",              name: "Zuzana Fialová",              role: "Majiteľka, Aura Wellness",              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/templates/web-agency-2/team-5.webp?_wi=2"
+              id: "5",              title: "Presvedčivý branding",              quote: "Potrebovali sme osviežiť našu značku a Grow With Social to zvládli s prehľadom. Nové logo a webová identita sú úžasné a naši zákazníci ich milujú.",              name: "Zuzana F.",              role: "Majiteľka, Aura Wellness",              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/templates/web-agency-2/shot-2.webp?_wi=1"
             }
           ]}
         />
