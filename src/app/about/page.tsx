@@ -24,7 +24,7 @@ export default function AboutPage() {
     >
       <ReactLenis root>
         <NavbarLayoutFloatingOverlay
-          brandName="Webild"
+          brandName="Grow With Social"
           navItems={[
             { name: "Home", id: "/" },
             { name: "Work", id: "/#work" },
@@ -63,8 +63,8 @@ export default function AboutPage() {
         />
 
         <FooterBase
-          logoText="Webild"
-          copyrightText="© 2026 | Webild"
+          logoText="Grow With Social"
+          copyrightText="© 2026 | Grow With Social"
           columns={[
             {
               title: "Company",              items: [
