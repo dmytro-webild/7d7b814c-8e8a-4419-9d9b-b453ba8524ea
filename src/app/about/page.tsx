@@ -32,7 +32,6 @@ export default function AboutPage() {
             { name: "About", id: "/about" },
             { name: "Contact", id: "/contact" }
           ]}
-          button={{ text: "Get Started", href: "/contact" }}
         />
 
         <AboutMetric
