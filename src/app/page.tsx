@@ -35,8 +35,8 @@ export default function WebAgency2Page() {
           navItems={[
             { name: "Práca", id: "work" },
             { name: "Služby", id: "services" },
-            { name: "O nás", id: "about" },
-            { name: "Kontakt", id: "contact" },
+            { name: "O nás", id: "/about" },
+            { name: "Kontakt", id: "/contact" },
           ]}
         />
         <HeroSplitDoubleCarousel
@@ -91,6 +91,23 @@ export default function WebAgency2Page() {
                 { imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/templates/web-agency-2/shot-4.webp?_wi=2", imageAlt: "Projekt značky 3" },
               ],
             },
+            {
+              title: "Tvorba web stránok a redizajn",              description: "Navrhujeme a vyvíjame moderné, responzívne webové stránky a prepracovávame existujúce pre lepší výkon.",              bentoComponent: "media-stack",              items: [
+                { imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/templates/web-agency-2/dev-2.webp", imageAlt: "Web development project - AgentFlow AI Platform" },
+                { imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/templates/web-agency-2/dev-1.webp", imageAlt: "Web development project - Architectural Studio" },
+                { imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/templates/web-agency-2/dev-3.webp", imageAlt: "Web development project - Summit Roofing" }
+              ]
+            },
+            {
+              title: "Spravovanie sociálnych sietí",              description: "Vytvárame a spravujeme angažujúci obsah pre vaše sociálne siete, čím zvyšujeme vašu online prítomnosť.",              bentoComponent: "marquee",              variant: "text",              texts: ["Stratégia obsahu", "Správa kampaní", "Analýza dát", "Interakcia s komunitou", "Rast publika"],
+              centerIcon: MessageCircle
+            },
+            {
+              title: "Tvorba loga",              description: "Navrhujeme jedinečné a vizuálne silné logá, ktoré dokonale reprezentujú vašu značku a hodnoty.",              bentoComponent: "reveal-icon",              icon: Sparkles
+            },
+            {
+              title: "Marketing a reklama",              description: "Komplexné marketingové a reklamné stratégie pre zvýšenie viditeľnosti, návštevnosti a konverzií.",              bentoComponent: "line-chart"
+            }
           ]}
         />
         <FeatureCardTwentySix
@@ -244,10 +261,10 @@ export default function WebAgency2Page() {
           columns={[
             {
               title: "Spoločnosť",              items: [
-                { label: "O nás", href: "#about" },
+                { label: "O nás", href: "/about" },
                 { label: "Služby", href: "#services" },
                 { label: "Práca", href: "#work" },
-                { label: "Kontakt", href: "#contact" },
+                { label: "Kontakt", href: "/contact" },
               ],
             },
             {
