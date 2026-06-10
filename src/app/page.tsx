@@ -25,7 +25,7 @@ export default function WebAgency2Page() {
       sizing="medium"
       background="none"
       cardStyle="glass-elevated"
-      primaryButtonStyle="metallic"
+      primaryButtonStyle="gradient"
       secondaryButtonStyle="glass"
       headingFontWeight="medium"
     >
@@ -102,7 +102,7 @@ export default function WebAgency2Page() {
           description="Výber projektov, ktoré sme vytvorili pre klientov naprieč odvetviami."
           textboxLayout="default"
           useInvertedBackground={false}
-          buttons={[{ text: "Zobraziť všetky práce", href: "#work" }]}+
+          buttons={[{ text: "Zobraziť všetky práce", href: "#work" }]}
           buttonAnimation="slide-up"
           cardClassName="!h-auto aspect-video"
           features={[
