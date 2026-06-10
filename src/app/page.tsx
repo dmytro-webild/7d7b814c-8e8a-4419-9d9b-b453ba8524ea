@@ -33,10 +33,11 @@ export default function WebAgency2Page() {
         <NavbarLayoutFloatingOverlay
           brandName="Grow With Social"
           navItems={[
+            { name: "Domov", id: "/" },
             { name: "Práca", id: "#work" },
             { name: "Služby", id: "#services" },
             { name: "O nás", id: "/about" },
-            { name: "Kontakt", id: "/contact" },
+            { name: "Kontakt", id: "/contact" }
           ]}
         />
         <HeroSplitDoubleCarousel
@@ -78,13 +79,6 @@ export default function WebAgency2Page() {
               variant: "text",              texts: ["Kľúčové slová", "Spätné odkazy", "Meta tagy", "Organická návštevnosť", "Poradie", "Analytika", "SERP", "Indexovanie"]
             },
             {
-              title: "Vývoj webu",              description: "Webové stránky na mieru, ktoré sú rýchle, responzívne a navrhnuté na konverziu.",              bentoComponent: "media-stack",              items: [
-                { imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/templates/web-agency-2/dev-2.webp?_wi=1", imageAlt: "Webový projekt - Platforma AgentFlow AI" },
-                { imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/templates/web-agency-2/dev-1.webp?_wi=1", imageAlt: "Webový projekt - Architektonické štúdio" },
-                { imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/templates/web-agency-2/dev-3.webp?_wi=1", imageAlt: "Webový projekt - Summit Roofing" }
-              ]
-            },
-            {
               title: "Budovanie značky",              description: "Vytvorte si zapamätateľnú identitu značky, ktorá osloví vaše publikum.",              bentoComponent: "media-stack",              items: [
                 { imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/templates/web-agency-2/shot-1.webp?_wi=2", imageAlt: "Projekt značky 1" },
                 { imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/templates/web-agency-2/shot-2.webp?_wi=2", imageAlt: "Projekt značky 2" },
@@ -107,6 +101,13 @@ export default function WebAgency2Page() {
             },
             {
               title: "Marketing a reklama",              description: "Komplexné marketingové a reklamné stratégie pre zvýšenie viditeľnosti, návštevnosti a konverzií.",              bentoComponent: "line-chart"
+            },
+            {
+              title: "Grafický dizajn",              description: "Pútavý vizuálny obsah a materiály, ktoré oživia vašu značku.",              bentoComponent: "media-stack",              items: [
+                { imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/templates/web-agency-2/shot-1.webp?_wi=1", imageAlt: "Grafický dizajn - UI UX Dizajn" },
+                { imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/templates/web-agency-2/shot-6.webp", imageAlt: "Grafický dizajn - Obal produktu" },
+                { imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/templates/web-agency-2/shot-9.webp", imageAlt: "Grafický dizajn - Brandové materiály" }
+              ]
             }
           ]}
         />
@@ -236,7 +237,7 @@ export default function WebAgency2Page() {
           }}
           positiveCard={{
             items: [
-              "Vlastné návrhy prispôsobené vašej značke",              "Bleskurýchly výkon na všetkých zariadeniach",              "Vstavané SEO na zvýšenie organickej návštevnosti",              "Moderný dizajn, ktorý buduje dôveru",              "Vyhradená podpora a údržba"
+              "Vlastný dizajn loga pre silnú identitu",              "Účinné reklamné kampane s preukázanými výsledkami",              "Kreatívny grafický dizajn pre pôsobivé vizuály",              "Profesionálne spravovanie sociálnych sietí pre angažovanosť",              "Vyhradená podpora a údržba pre dlhodobý úspech"
             ]
           }}
         />
