@@ -16,7 +16,7 @@ export default function ContactPage() {
       sizing="medium"
       background="none"
       cardStyle="glass-elevated"
-      primaryButtonStyle="metallic"
+      primaryButtonStyle="gradient"
       secondaryButtonStyle="glass"
       headingFontWeight="medium"
     >
@@ -24,11 +24,11 @@ export default function ContactPage() {
         <NavbarLayoutFloatingOverlay
           brandName="Webild"
           navItems={[
-            { name: "Home", href: "/" },
-            { name: "Work", href: "/#work" },
-            { name: "Services", href: "/#services" },
-            { name: "About", href: "/about" },
-            { name: "Contact", href: "/contact" }
+            { name: "Home", id: "/" },
+            { name: "Work", id: "/#work" },
+            { name: "Services", id: "/#services" },
+            { name: "About", id: "/about" },
+            { name: "Contact", id: "/contact" }
           ]}
           button={{ text: "Get Started", href: "/contact" }}
         />
