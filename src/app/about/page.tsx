@@ -4,7 +4,7 @@ import ReactLenis from "lenis/react";
 import { ThemeProvider } from "@/providers/themeProvider/ThemeProvider";
 import NavbarLayoutFloatingOverlay from "@/components/navbar/NavbarLayoutFloatingOverlay/NavbarLayoutFloatingOverlay";
 import AboutMetric from "@/components/sections/about/AboutMetric";
-import TeamCardOne from "@/components/sections/team/TeamCardOne";
+
 import FooterBase from "@/components/sections/footer/FooterBase";
 import { Clock, Sparkles, Star } from "lucide-react";
 
@@ -45,21 +45,7 @@ export default function AboutPage() {
           useInvertedBackground={false}
         />
 
-        <TeamCardOne
-          title="Meet Our Talented Team"
-          description="Dedicated to bringing your vision to life with creativity and expertise."
-          textboxLayout="default"
-          useInvertedBackground={false}
-          animationType="slide-up"
-          gridVariant="uniform-all-items-equal"
-          members={[
-            { id: "1", name: "Sarah Miller", role: "Lead Developer", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/templates/web-agency-2/team-1.webp?_wi=1", imageAlt: "Sarah Miller" },
-            { id: "2", name: "Valentina Reyes", role: "Creative Director", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/templates/web-agency-2/team-2.webp?_wi=1", imageAlt: "Valentina Reyes" },
-            { id: "3", name: "Carlos Mendoza", role: "UX Designer", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/templates/web-agency-2/team-3.webp?_wi=1", imageAlt: "Carlos Mendoza" },
-            { id: "4", name: "Emily Chen", role: "Marketing Strategist", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/templates/web-agency-2/team-4.webp?_wi=1", imageAlt: "Emily Chen" },
-            { id: "5", name: "David Lee", role: "Project Manager", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/templates/web-agency-2/team-5.webp?_wi=1", imageAlt: "David Lee" }
-          ]}
-        />
+        
 
         <FooterBase
           logoText="Grow With Social"
